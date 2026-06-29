@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+ppo_racing.zip
+.venv/
+env/
+.vscode/settings.json
