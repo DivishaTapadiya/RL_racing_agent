@@ -12,7 +12,7 @@ The project consists of two versions of the racing environment:
 
 ###  `racing_env.py`
 - Initial implementation of the custom racing environment.
-- Basic reward function based on forward progress, checkpoints, and finishing the race.
+- Basic reward function based on forward progress and finishing the race.
 - Used as the baseline environment for training and experimentation.
 
 ###  `racing_env1.py`
