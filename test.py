@@ -2,7 +2,7 @@
 import os
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 from stable_baselines3 import PPO
-from racing_env import RacingEnv
+from racing_env1 import RacingEnv
 import pygame
 
 # Create environment with rendering enabled
